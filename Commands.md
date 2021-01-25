@@ -2,7 +2,7 @@
 
 ### /team
 * [/team add](#team-add-teamname-color-material)
-* [/team leave](#team-leave-player)
+* [/team leave](#team-leave-teamname-player)
 * [/team list](#team-list)
 * [/team remove](#team-remove-teamname)
 * [/team setSpawnPoint](#team-setSpawnPoint-teamname-)
