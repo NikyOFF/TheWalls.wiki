@@ -9,22 +9,22 @@
 ### /wall
 * [/wall add](#wall-add-wallname)
 * [/wall save](#wall-save-wallname)
-* [/wall remove]()
-* [/wall create]()
-* [/wall destroy]()
-* [/wall createAll]()
-* [/wall destroyAll]()
+* [/wall remove](#wall-remove-wallname)
+* [/wall create](#wall-create-wallname)
+* [/wall destroy](#wall-destroy-wallname)
+* [/wall createAll](#wall-createAll)
+* [/wall destroyAll](#wall-destroyAll)
 ### /round
-* /round start
-* /round stop
-* /round info
-* /round setEndTime
-* /round setFallTime
-* /round setMaxBorderSize
-* /round setMinBorderSize
-* /round devMode
-* /round deadLighting
-* /round respawn
+* [/round start](#round-start)
+* [/round stop](#round-stop)
+* [/round info](#round-info)
+* [/round setEndTime]()
+* [/round setFallTime]()
+* [/round setMaxBorderSize]()
+* [/round setMinBorderSize]()
+* [/round devMode](#round-devmode)
+* [/round deadLighting]()
+* [/round respawn](#round-respawn-playername)
 
 ***
 
