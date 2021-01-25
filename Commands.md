@@ -1,19 +1,19 @@
 **Index**
 
 ### /team
-* /team add
-* /team leave
-* /team list
-* /team remove
-* /team setSpawnPoint
+* [/team add](#team-add-teamname-color-material)
+* [/team leave](#team-leave-player)
+* [/team list](#team-list)
+* [/team remove](#team-remove-teamname)
+* [/team setSpawnPoint](#team-setSpawnPoint-teamname-)
 ### /wall
-* /wall add
-* /wall save
-* /wall remove
-* /wall create
-* /wall destroy
-* /wall createAll
-* /wall destroyAll
+* [/wall add]()
+* [/wall save]()
+* [/wall remove]()
+* [/wall create]()
+* [/wall destroy]()
+* [/wall createAll]()
+* [/wall destroyAll]()
 ### /round
 * /round start
 * /round stop
