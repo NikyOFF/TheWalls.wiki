@@ -2,5 +2,11 @@
 
 ***
 
-
 ## [!] _This plugin is intended for holding events or other events and is not suitable for full minigame servers_
+
+## Setup
+
+***
+
+[Step by Step Instructions](https://github.com/NikyOFF/TheWalls-v1.0.4/wiki/Instructions)
+
