@@ -1,4 +1,4 @@
-# Welcome to TheWalls wiki plugin**
+# Welcome to TheWalls wiki plugin
 
 ***
 
