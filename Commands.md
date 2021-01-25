@@ -2,6 +2,7 @@
 
 ### /team
 * [/team add](#team-add-teamname-color-material)
+* [/team book](#team-book)
 * [/team leave](#team-leave-teamname-player)
 * [/team list](#team-list)
 * [/team remove](#team-remove-teamname)
@@ -29,6 +30,7 @@
 ***
 
 ## /team add {teamName} {color} {material}
+## /team book
 ## /team leave {teamName} {player}
 ## /team list
 ## /team remove {teamName}
