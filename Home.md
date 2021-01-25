@@ -1,8 +1,5 @@
 # Welcome to TheWalls wiki plugin
-
-***
-
-## [!] _This plugin is intended for holding events or other events and is not suitable for full minigame servers_
+[!] _This plugin is intended for holding events or other events and is not suitable for full minigame servers_
 
 ## Setup
 
