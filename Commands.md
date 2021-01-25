@@ -5,10 +5,10 @@
 * [/team leave](#team-leave-teamname-player)
 * [/team list](#team-list)
 * [/team remove](#team-remove-teamname)
-* [/team setSpawnPoint](#team-setSpawnPoint-teamname-)
+* [/team setSpawnPoint](#team-leave-teamname-player)
 ### /wall
-* [/wall add]()
-* [/wall save]()
+* [/wall add](#wall-add-wallname)
+* [/wall save](#wall-save-wallname)
 * [/wall remove]()
 * [/wall create]()
 * [/wall destroy]()
