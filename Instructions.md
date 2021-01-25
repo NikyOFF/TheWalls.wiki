@@ -5,6 +5,6 @@
 3. Start the server and the plugin will be activated and will creating the config and locale files.
 4. Go to the Setup game instructions for single servers.
 
-# Setup game (single server)
+# Setup game
 
 ...
