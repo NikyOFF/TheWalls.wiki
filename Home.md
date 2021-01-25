@@ -1,4 +1,5 @@
 # Welcome to TheWalls wiki plugin
+**Plugin based on Spigot core**
 [!] _This plugin is intended for holding events or other events and is not suitable for full minigame servers_
 
 ## Setup
