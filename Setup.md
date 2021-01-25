@@ -1,0 +1,1 @@
+[Step by Step Instructions](https://github.com/NikyOFF/TheWalls-v1.0.4/wiki/Instructions)
