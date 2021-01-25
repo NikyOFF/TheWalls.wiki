@@ -1,6 +1,6 @@
 ## Setup
 
-1. Download current [thewalls.jar](https://github.com/NikyOFF/TheWalls-v1.1.4/tree/main/v1.1.4) file.
+1. Download current [thewalls.jar](https://github.com/NikyOFF/TheWalls-v1.1.4/tree/main/v1.1.5) file.
 2. Move the jar file to the plugins folder of your target server!
 3. Start the server and the plugin will be activated and will creating the config and locale files.
 4. Go to the Setup game instructions for servers.
