@@ -22,8 +22,8 @@
 * [/round setFallTime]()
 * [/round setMaxBorderSize]()
 * [/round setMinBorderSize]()
-* [/round devMode](#round-devmode)
-* [/round deadLighting]()
+* [/round devMode](#round-devMode-truefalse)
+* [/round deadLighting](#round-deadlighting-truefalse)
 * [/round respawn](#round-respawn-playername)
 
 ***
