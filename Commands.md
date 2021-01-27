@@ -34,19 +34,19 @@
 Permission: TheWalls.team     
 Description: ...
 ## /team book
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 ## /team leave {teamName} {player}
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 ## /team list
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 ## /team remove {teamName}
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 ## /team setSpawnPoint {teamName} {x} {y} {z}
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 
 ***
