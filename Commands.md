@@ -31,7 +31,7 @@
 ***
 
 ## /team add {teamName} {color} {material}
-Permission: TheWalls.team
+Permission: TheWalls.team     
 Description: ...
 ## /team book
 Permission: TheWalls.team
