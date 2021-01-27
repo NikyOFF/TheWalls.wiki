@@ -31,15 +31,28 @@
 ***
 
 ## /team add {teamName} {color} {material}
+Permission: TheWalls.team
+Description: ...
 ## /team book
+Permission: TheWalls.team
+Description: ...
 ## /team leave {teamName} {player}
+Permission: TheWalls.team
+Description: ...
 ## /team list
+Permission: TheWalls.team
+Description: ...
 ## /team remove {teamName}
+Permission: TheWalls.team
+Description: ...
 ## /team setSpawnPoint {teamName} {x} {y} {z}
+Permission: TheWalls.team
+Description: ...
 
 ***
 
 ## /wall add {wallName}
+Permission: TheWalls.wall
 ## /wall save {wallName}
 ## /wall remove {wallName}
 ## /wall create {wallName}
