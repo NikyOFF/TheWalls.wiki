@@ -26,6 +26,7 @@
 * [/round devMode](#round-devMode-truefalse)
 * [/round deadLighting](#round-deadlighting-truefalse)
 * [/round respawn](#round-respawn-playername)
+* [/round kill](#round-kill-playername
 
 ***
 
@@ -58,3 +59,4 @@
 ## /round devMode [true|false]
 ## /round deadLighting [true|false]
 ## /round respawn {playerName}
+## /round kill {playerName}
