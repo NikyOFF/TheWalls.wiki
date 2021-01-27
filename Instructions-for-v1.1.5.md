@@ -12,7 +12,7 @@
 ## Further details
 
 ### Admin information
-* Commands
+* [Commands](#)
 * Permissions
 * Updating the plugin
 * Localization
