@@ -32,22 +32,22 @@
 ***
 
 ## /map add {mapName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /map remove {mapName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /map set {mapName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /map save
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /map setup
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /map settings
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ***
 
@@ -55,62 +55,62 @@ Description: ...
 Permission: TheWalls.setup     
 Description: ...
 ## /team remove {teamName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /team setSpawnPoint {teamName} [x] [y] [z]
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /team book
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /team join {teamName} [player]
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /team leave {player}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 
 ***
 
 ## /wall add {wallName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /wall remove {wallName}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /wall create {wallName} {is fallen?: true|false}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /wall save {wallName} {is fallen?: true|false}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 
 ***
 
 ## /round start
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round stop
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round check
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round respawn [playerName]
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round devMode
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round debugRound
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round debugMap
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round debugTeams
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /round debugWalls
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
