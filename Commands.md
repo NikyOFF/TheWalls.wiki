@@ -52,7 +52,7 @@ Description: ...
 ***
 
 ## /team add {teamName} {color} {material}
-Permission: TheWalls.setup
+Permission: TheWalls.setup     
 Description: ...
 ## /team remove {teamName}
 Permission: TheWalls.setup
