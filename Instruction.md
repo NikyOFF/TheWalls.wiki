@@ -14,5 +14,4 @@
 ### Admin information
 * [Commands](#)
 * Permissions
-* Updating the plugin
 * Localization
