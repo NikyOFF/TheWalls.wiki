@@ -1,110 +1,116 @@
 **Index**
-
+### /map
+* [/map add](#)
+* [/map remove](#)
+* [/map set](#)
+* [/map save](#)
+* [/map setup](#)
+* [/map settings](#)
 ### /team
-* [/team add](#team-add-teamname-color-material)
-* [/team book](#team-book)
-* [/team leave](#team-leave-teamname-player)
-* [/team list](#team-list)
-* [/team remove](#team-remove-teamname)
-* [/team setSpawnPoint](#team-leave-teamname-player)
+* [/team add](#)
+* [/team remove](#)
+* [/team setSpawnPoint](#)
+* [/team book](#)
+* [/team join](#)
+* [/team leave](#)
 ### /wall
-* [/wall add](#wall-add-wallname)
-* [/wall save](#wall-save-wallname)
-* [/wall remove](#wall-remove-wallname)
-* [/wall create](#wall-create-wallname)
-* [/wall destroy](#wall-destroy-wallname)
-* [/wall createAll](#wall-createAll)
-* [/wall destroyAll](#wall-destroyAll)
+* [/wall add](#)
+* [/wall remove](#)
+* [/wall create](#)
+* [/wall save](#)
 ### /round
-* [/round start](#round-start)
-* [/round stop](#round-stop)
-* [/round info](#round-info)
-* [/round setEndTime](#round-setfalltime-time-int)
-* [/round setFallTime](#round-setfalltime-time-int)
-* [/round setMaxBorderSize](#round-setmaxbordersize-size-int)
-* [/round setMinBorderSize](#round-setminbordersize-size-int)
-* [/round devMode](#round-devMode-truefalse)
-* [/round deadLighting](#round-deadlighting-truefalse)
-* [/round respawn](#round-respawn-playername)
-* [/round kill](#round-kill-playername)
+* [/round start](#)
+* [/round stop](#)
+* [/round check](#)
+* [/round respawn](#)
+* [/round devMode](#)
+* [/round debugRound](#)
+* [/round debugMap](#)
+* [/round debugTeams](#)
+* [/round debugWalls](#)
 
 ***
 
+## /map add {mapName}
+Permission: TheWalls.setup
+Description: ...
+## /map remove {mapName}
+Permission: TheWalls.setup
+Description: ...
+## /map set {mapName}
+Permission: TheWalls.setup
+Description: ...
+## /map save
+Permission: TheWalls.setup
+Description: ...
+## /map setup
+Permission: TheWalls.setup
+Description: ...
+## /map settings
+Permission: TheWalls.setup
+Description: ...
+***
+
 ## /team add {teamName} {color} {material}
-Permission: TheWalls.team     
-Description: ...
-## /team book
-Permission: TheWalls.team     
-Description: ...
-## /team leave {teamName} {player}
-Permission: TheWalls.team     
-Description: ...
-## /team list
-Permission: TheWalls.team     
+Permission: TheWalls.setup
 Description: ...
 ## /team remove {teamName}
-Permission: TheWalls.team     
+Permission: TheWalls.setup
 Description: ...
-## /team setSpawnPoint {teamName} {x} {y} {z}
-Permission: TheWalls.team     
+## /team setSpawnPoint {teamName} [x] [y] [z]
+Permission: TheWalls.setup
+Description: ...
+## /team book
+Permission: TheWalls.setup
+Description: ...
+## /team join {teamName} [player]
+Permission: TheWalls.setup
+Description: ...
+## /team leave {player}
+Permission: TheWalls.setup
 Description: ...
 
 ***
 
 ## /wall add {wallName}
-Permission: TheWalls.wall     
-Description: ...
-## /wall save {wallName}
-Permission: TheWalls.wall     
+Permission: TheWalls.setup
 Description: ...
 ## /wall remove {wallName}
-Permission: TheWalls.wall     
+Permission: TheWalls.setup
 Description: ...
-## /wall create {wallName}
-Permission: TheWalls.wall     
+## /wall create {wallName} {is fallen?: true|false}
+Permission: TheWalls.setup
 Description: ...
-## /wall destroy {wallName}
-Permission: TheWalls.wall     
-Description: ...
-## /wall createAll
-Permission: TheWalls.wall     
-Description: ...
-## /wall destroyAll
-Permission: TheWalls.wall     
+## /wall save {wallName} {is fallen?: true|false}
+Permission: TheWalls.setup
 Description: ...
 
 ***
 
 ## /round start
-Permission: TheWalls.round     
+Permission: TheWalls.setup
 Description: ...
 ## /round stop
-Permission: TheWalls.round     
+Permission: TheWalls.setup
 Description: ...
-## /round info
-Permission: TheWalls.round     
+## /round check
+Permission: TheWalls.setup
 Description: ...
-## /round setEndTime {time: int}
-Permission: TheWalls.round     
+## /round respawn [playerName]
+Permission: TheWalls.setup
 Description: ...
-## /round setFallTime {time: int}
-Permission: TheWalls.round     
+## /round devMode
+Permission: TheWalls.setup
 Description: ...
-## /round setMaxBorderSize {size: int}
-Permission: TheWalls.round     
+## /round debugRound
+Permission: TheWalls.setup
 Description: ...
-## /round setMinBorderSize {size: int}
-Permission: TheWalls.round     
+## /round debugMap
+Permission: TheWalls.setup
 Description: ...
-## /round devMode [true|false]
-Permission: TheWalls.round     
+## /round debugTeams
+Permission: TheWalls.setup
 Description: ...
-## /round deadLighting [true|false]
-Permission: TheWalls.round     
-Description: ...
-## /round respawn {playerName}
-Permission: TheWalls.round     
-Description: ...
-## /round kill {playerName}
-Permission: TheWalls.round     
+## /round debugWalls
+Permission: TheWalls.setup
 Description: ...
