@@ -5,9 +5,9 @@
 
 ## Setup
 
-[Step by Step Instructions](https://github.com/NikyOFF/TheWalls-v1.1.5/wiki/Instructions-for-v1.1.5)
+[Step by Step Instructions](https://github.com/NikyOFF/TheWalls/wiki/Instruction)
 
 ### Admin-Information
 
-[Commands](https://github.com/NikyOFF/TheWalls-v1.1.5/wiki/Commands)
+[Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands)
 
