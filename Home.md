@@ -5,11 +5,11 @@
 
 ## Установка
 
-[Пошаговая инструкцию](https://github.com/NikyOFF/TheWalls/wiki/Instruction)
+[Пошаговая инструкцию](https://github.com/NikyOFF/TheWalls/wiki/Instruction_RU)
 
 ### Информация для администрации
 
-[Команды](https://github.com/NikyOFF/TheWalls/wiki/Commands)
+[Команды](https://github.com/NikyOFF/TheWalls/wiki/Commands_RU)
 
 
 ***
