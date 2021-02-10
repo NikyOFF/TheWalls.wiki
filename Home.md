@@ -11,6 +11,10 @@
 
 [Команды](https://github.com/NikyOFF/TheWalls/wiki/Commands)
 
+
+***
+
+
 ## Setup
 
 [Step by Step Instructions]()
