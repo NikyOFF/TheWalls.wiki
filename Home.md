@@ -3,11 +3,11 @@
 * This plugin is intended for holding events or other events and is not suitable for full minigame servers
 * Only work with [_**FAWE**_](https://www.spigotmc.org/resources/fast-async-worldedit.13932)
 
-## Setup
+## Setup (RUS)
 
 [Step by Step Instructions](https://github.com/NikyOFF/TheWalls/wiki/Instruction)
 
-### Admin-Information
+### Admin-Information (RUS)
 
 [Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands)
 
