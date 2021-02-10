@@ -21,9 +21,9 @@
 
 ## Setup
 
-[Step by Step Instructions]()
+[Step by Step Instructions](https://github.com/NikyOFF/TheWalls/wiki/Instruction_EN)
 
 ### Admin-Information
 
-[Commands]()
+[Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands_EN)
 
