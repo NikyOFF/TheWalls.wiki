@@ -5,9 +5,17 @@
 
 ## Setup (RUS)
 
-[Step by Step Instructions](https://github.com/NikyOFF/TheWalls/wiki/Instruction)
+[Пошаговая инструкцию](https://github.com/NikyOFF/TheWalls/wiki/Instruction)
 
 ### Admin-Information (RUS)
 
-[Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands)
+[Команды](https://github.com/NikyOFF/TheWalls/wiki/Commands)
+
+## Setup
+
+[Step by Step Instructions]()
+
+### Admin-Information
+
+[Commands]()
 
