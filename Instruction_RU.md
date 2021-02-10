@@ -12,6 +12,6 @@
 ## Дальнейшие подробности
 
 ### Информация для администрации
-* [Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands_RU)
-* Permissions
-* Localization
+* [Команды](https://github.com/NikyOFF/TheWalls/wiki/Commands_RU)
+* Права
+* Локализация
