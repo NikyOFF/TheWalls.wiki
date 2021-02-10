@@ -1,17 +1,17 @@
 ## Setup
 
-1. Download current [build](https://github.com/NikyOFF/TheWalls/tree/main/spigot-1.16.5/build) to your server.
-2. Move the jar files to the plugins folder of your target server!
-3. Start the server and the plugin will be activated and will creating the config and locale files.
-4. Go to the Setup game instructions for servers.
+1. Скачайте текущий [build](https://github.com/NikyOFF/TheWalls/tree/main/spigot-1.16.5/build) на ваш сервер.
+2. Переместите jar-файлы в папки с плагинами на вашем сервере!
+3. Запустите сервер и плагин создаст все нужные конфигурации и локальные файлы.
+4. Дальше направляйтесь в инструкцию по установки игры для сервера.
 
-## Setup game
+## Установка игры
 
 ...
 
-## Further details
+## Дальнейшие подробности
 
-### Admin information
-* [Commands](#)
+### Информация для администрации
+* [Commands](https://github.com/NikyOFF/TheWalls/wiki/Commands_RU)
 * Permissions
 * Localization
