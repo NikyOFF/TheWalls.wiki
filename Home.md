@@ -1,5 +1,5 @@
 # Добро пожаловать на вики плагина TheWalls
-* Плагин основан на ядре [_**Spigot core**_](https://www.spigotmc.org/)
+* Плагин основан на ядре [_**Spigot**_](https://www.spigotmc.org/)
 * Этот плагин не подходит для установки на реальные проекты и предназначен скорее для проведения ивентов.
 * Работает только вместе с плагином [_**FAWE**_](https://www.spigotmc.org/resources/fast-async-worldedit.13932)
 
